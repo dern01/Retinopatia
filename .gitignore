@@ -1,0 +1,20 @@
+# Środowisko i pliki tymczasowe
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+Thumbs.db
+desktop.ini
+
+# Modele
+checkpoints/
+*.pt
+
+# Wyniki starego uruchomienia treningu głównego (sekcje 30–35)
+cv_folds_main.csv
+test_ensemble_ci.csv
+training_curves.png
+confusion_matrix.png
+worst_errors.png
+
+# Stara wersja notatnika
+UMwDM*kopia.ipynb
